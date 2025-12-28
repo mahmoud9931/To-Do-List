@@ -1,0 +1,52 @@
+.app{
+  border: 2px solid #5f5c5c;
+  margin: 50px auto;
+  padding: 30px 30px;
+  width: 500px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px #c4c1c1;
+  background-color: #f5f5f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h2{
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+.to-do-container{
+  display: flex;
+  flex-direction: column;
+}
+.to-do-container ul li{
+  width: 170px;
+  overflow-wrap: break-word;
+  list-style-type: '✨';
+  margin: 5px 0;
+  cursor: pointer;
+}
+input{
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+
+}
+button{
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #52805e;
+  color: white;
+  cursor: pointer;
+}
+.done{
+  text-decoration: line-through;
+  color: gray;
+
+}
+.item{
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
